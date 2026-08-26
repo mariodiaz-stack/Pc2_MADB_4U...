@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Ejercicio No#1 Frutas -->
+<!--  MADB -->
+
+<!-- Elemento raíz que contiene todas las frutas -->
+<frutas>
+    <!-- Fruta 1: cereza -->
+    <fruta>
+        <!-- Nombre de la fruta -->
+        <nombre>cereza</nombre>
+    </fruta>
+    <!-- Fruta 2: naranja -->
+    <fruta>
+        <!-- Nombre de la fruta -->
+        <nombre>naranja</nombre>
+    </fruta>
+    <!-- Fruta 3: manzana -->
+    <fruta>
+        <!-- Nombre de la fruta -->
+        <nombre>manzana</nombre>
+    </fruta>
+    <!-- Fruta 4: pera -->
+    <fruta>
+        <!-- Nombre de la fruta -->
+        <nombre>pera</nombre>
+    </fruta>
+    <!-- Fruta 5: uva -->
+    <fruta>
+        <!-- Nombre de la fruta -->
+        <nombre>uva</nombre>
+    </fruta>
+    <!-- Fruta 6: sandía -->
+    <fruta>
+        <!-- Nombre de la fruta -->
+        <nombre>sandía</nombre>
+    </fruta>
+    <!-- Fruta 7: mango -->
+    <fruta>
+        <!-- Nombre de la fruta -->
+        <nombre>mango</nombre>
+    </fruta>
+    <!-- Fruta 8: piña -->
+    <fruta>
+        <!-- Nombre de la fruta -->
+        <nombre>piña</nombre>
+    </fruta>
+    <!-- Fruta 9: fresa -->
+    <fruta>
+        <!-- Nombre de la fruta -->
+        <nombre>fresa</nombre>
+    </fruta>
+    <!-- Fruta 10: papaya -->
+    <fruta>
+        <!-- Nombre de la fruta -->
+        <nombre>papaya</nombre>
+    </fruta>
+</frutas>

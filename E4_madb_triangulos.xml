@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Ejercicio No#4 Triangulos -->
+<!--  MADB -->
+
+<!-- Elemento raíz que contiene los triángulos -->
+<triangulos>
+    <!-- Triángulo original número 1 -->
+    <triangulo base="7" altura="5">
+        <!-- Datos del primer triángulo -->
+    </triangulo>
+
+    <!-- Triángulo original número 2 -->
+    <triangulo base="2" altura="6">
+        <!-- Datos del segundo triángulo -->
+    </triangulo>
+
+    <!-- Triángulo original número 3 -->
+    <triangulo base="3" altura="3">
+        <!-- Datos del tercer triángulo -->
+    </triangulo>
+
+    <!-- Triángulo agregado número 4 -->
+    <triangulo base="4" altura="5">
+        <!-- Datos del cuarto triángulo -->
+    </triangulo>
+
+    <!-- Triángulo agregado número 5 -->
+    <triangulo base="6" altura="8">
+        <!-- Datos del quinto triángulo -->
+    </triangulo>
+
+    <!-- Triángulo agregado número 6 -->
+    <triangulo base="9" altura="4">
+        <!-- Datos del sexto triángulo -->
+    </triangulo>
+
+    <!-- Triángulo agregado número 7 -->
+    <triangulo base="10" altura="7">
+        <!-- Datos del séptimo triángulo -->
+    </triangulo>
+
+    <!-- Triángulo agregado número 8 -->
+    <triangulo base="5" altura="9">
+        <!-- Datos del octavo triángulo -->
+    </triangulo>
+
+    <!-- Triángulo agregado número 9 -->
+    <triangulo base="8" altura="6">
+        <!-- Datos del noveno triángulo -->
+    </triangulo>
+
+    <!-- Triángulo agregado número 10 -->
+    <triangulo base="12" altura="10">
+        <!-- Datos del décimo triángulo -->
+    </triangulo>
+
+</triangulos>

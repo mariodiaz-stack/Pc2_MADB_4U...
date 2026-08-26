@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Ejercicio No#3 Figuras -->
+<!--  MADB -->
+
+<!-- Elemento raíz que contiene todas las figuras -->
+<figuras>
+    <!-- Primera figura plana -->
+    <figura tipo="plana">
+        <!-- Nombre de la figura -->
+        <nombre>cuadrado</nombre>
+        <!-- Cantidad de lados -->
+        <lados>4</lados>
+    </figura>
+    <!-- Segunda figura plana -->
+    <figura tipo="plana">
+        <!-- Nombre de la figura -->
+        <nombre>triángulo</nombre>
+        <!-- Cantidad de lados -->
+        <lados>3</lados>
+    </figura>
+    <!-- Figura tridimensional original -->
+    <figura tipo="tridimensional">
+        <!-- Nombre de la figura -->
+        <nombre>cubo</nombre>
+        <!-- Cantidad de aristas -->
+        <aristas>12</aristas>
+        <!-- Cantidad de caras -->
+        <caras>6</caras>
+    </figura>
+    <!-- Figura agregada -->
+    <figura tipo="plana">
+        <!-- Nombre de la figura -->
+        <nombre>rectángulo</nombre>
+        <!-- Cantidad de lados -->
+        <lados>4</lados>
+    </figura>
+    <!-- Figura agregada -->
+    <figura tipo="plana">
+        <!-- Nombre de la figura -->
+        <nombre>pentágono</nombre>
+        <!-- Cantidad de lados -->
+        <lados>5</lados>
+    </figura>
+    <!-- Figura agregada -->
+    <figura tipo="plana">
+        <!-- Nombre de la figura -->
+        <nombre>hexágono</nombre>
+        <!-- Cantidad de lados -->
+        <lados>6</lados>
+    </figura>
+    <!-- Figura agregada -->
+    <figura tipo="plana">
+        <!-- Nombre de la figura -->
+        <nombre>octágono</nombre>
+        <!-- Cantidad de lados -->
+        <lados>8</lados>
+    </figura>
+    <!-- Figura agregada -->
+    <figura tipo="tridimensional">
+        <!-- Nombre de la figura -->
+        <nombre>esfera</nombre>
+        <!-- Cantidad de caras -->
+        <caras>1</caras>
+    </figura>
+    <!-- Figura agregada -->
+    <figura tipo="tridimensional">
+        <!-- Nombre de la figura -->
+        <nombre>cilindro</nombre>
+        <!-- Cantidad de caras -->
+        <caras>3</caras>
+    </figura>
+    <!-- Figura agregada -->
+    <figura tipo="tridimensional">
+        <!-- Nombre de la figura -->
+        <nombre>pirámide</nombre>
+        <!-- Cantidad de caras -->
+        <caras>5</caras>
+    </figura>
+</figuras>

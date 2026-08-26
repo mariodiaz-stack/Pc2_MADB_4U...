@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Ejercicio No#5 Numeros -->
+<!--  MADB -->
+
+<!-- Elemento raíz que contiene todos los números -->
+<numeros>
+
+    <!-- Primer número original -->
+    <numero letra="u" letra2="n" letra3="o">1</numero>
+
+    <!-- Segundo número original -->
+    <numero letra="d" letra2="o" letra3="s">22</numero>
+
+    <!-- Tercer número original -->
+    <numero letra="s" letra2="e" letra3="i" letra4="s">666666</numero>
+
+    <!-- Cuarto número: debe ser clave -->
+    <numero letra="c" letra2="l" letra3="a" letra4="v" letra5="e">clave</numero>
+
+    <!-- Quinto número agregado -->
+    <numero letra="c" letra2="i" letra3="n" letra4="c" letra5="o">5</numero>
+
+    <!-- Sexto número agregado -->
+    <numero letra="d" letra2="i" letra3="e" letra4="z">10</numero>
+
+    <!-- Séptimo número agregado -->
+    <numero letra="t" letra2="r" letra3="e" letra4="s">3</numero>
+
+    <!-- Octavo número agregado -->
+    <numero letra="s" letra2="i" letra3="e" letra4="t" letra5="e">7</numero>
+
+    <!-- Noveno número agregado -->
+    <numero letra="o" letra2="c" letra3="h" letra4="o">8</numero>
+
+    <!-- Décimo número agregado -->
+    <numero letra="n" letra2="u" letra3="e" letra4="v" letra5="e">9</numero>
+
+</numeros>

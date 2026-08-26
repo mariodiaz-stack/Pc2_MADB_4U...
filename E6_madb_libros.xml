@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Ejercicio No#6 Libros -->
+<!--  MADB -->
+
+<!-- Elemento principal que contiene toda la información del pedido -->
+<pedido>
+
+    <!-- Información de la persona que realiza la compra -->
+    <cliente>
+        <!-- Nombre del cliente -->
+        <nombre>ANA LUCÍA </nombre>
+        <apellido>PÉREZ RAMÍREZ </apellido>
+        <!-- Dirección donde se entregará el pedido -->
+        <direccion>
+            <calle>6a Avenida 14-30</calle>
+            <zona>Zona 1</zona>
+            <ciudad>Quetzaltenango</ciudad>
+            <!-- Código postal de Quetzaltenango -->
+            <codigoPostal>09001</codigoPostal>
+        </direccion>
+    </cliente>
+
+    <!-- Persona que recibirá el pedido -->
+    <receptor>
+        <nombre>Alexander Diaz </nombre>
+    </receptor>
+
+    <!-- Lista de productos solicitados -->
+    <productos>
+
+        <!-- Primer producto: 3 libros de Matemática -->
+        <producto codigo="LIB-MAT-101" cantidad="3">
+            <nombre>Libro Matemática Primero Básico</nombre>
+            <precio moneda="GTQ">125.00</precio>
+            <editorial>Educación Moderna</editorial>
+        </producto>
+
+        <!-- Segundo producto: 2 diccionarios de español -->
+        <producto codigo="DIC-ESP-02" cantidad="2">
+            <nombre>Diccionario de Español</nombre>
+            <precio moneda="GTQ">85.75</precio>
+            <editorial>Lengua Viva</editorial>
+        </producto>
+
+    </productos>
+
+    <!-- Información sobre el método de envío -->
+    <envio>
+        <servicio>Expreso</servicio>
+    </envio>
+
+    <!-- Indica que la factura utilizará la misma dirección -->
+    <facturacion>
+        <mismaDireccion>true</mismaDireccion>
+    </facturacion>
+
+    <!-- Información adicional proporcionada por el cliente -->
+    <observaciones>
+        Necesito los libros antes del inicio de clases.
+    </observaciones>
+
+</pedido>

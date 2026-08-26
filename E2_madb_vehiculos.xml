@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Ejercicio No#2 Vehículos -->
+<!--  MADB -->
+
+<!-- Elemento raíz que contiene los vehículos -->
+<vehiculos>
+    <!-- Grupo de vehículos terrestres -->
+    <terrestres>
+        <!-- Vehículo terrestre original -->
+        <vehiculo>bicicleta</vehiculo>
+        <!-- Vehículo terrestre original -->
+        <vehiculo>coche</vehiculo>
+        <!-- Vehículo terrestre original -->
+        <vehiculo>tractor</vehiculo>
+        <!-- Vehículo terrestre agregado -->
+        <vehiculo>motocicleta</vehiculo>
+        <!-- Vehículo terrestre agregado -->
+        <vehiculo>autobús</vehiculo>
+    </terrestres>
+
+    <!-- Grupo de vehículos acuáticos -->
+    <acuaticos>
+        <!-- Vehículo acuático original -->
+        <vehiculo>canoa</vehiculo>
+        <!-- Vehículo acuático agregado -->
+        <vehiculo>lancha</vehiculo>
+        <!-- Vehículo acuático agregado -->
+        <vehiculo>barco</vehiculo>
+    </acuaticos>
+
+    <!-- Grupo de vehículos aéreos -->
+    <aereos>
+        <!-- Vehículo aéreo original -->
+        <vehiculo>avioneta</vehiculo>
+        <!-- Vehículo aéreo original -->
+        <vehiculo>helicóptero</vehiculo>
+        <!-- Vehículo aéreo agregado -->
+        <vehiculo>avión</vehiculo>
+        <!-- Vehículo aéreo agregado -->
+        <vehiculo>jet</vehiculo>
+    </aereos>
+</vehiculos>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Ejercicio No#7 Ferreteria -->
+<!--  MADB -->
+
+<!-- Elemento principal que contiene toda la información del pedido -->
+<pedido>
+    <!-- Información de la persona que realiza el pedido -->
+    <cliente>
+        <!-- Nombre del cliente -->
+        <nombre>JOSÉ ANTONIO </nombre>
+        <apellido>GARCÍA SOTO </apellido>
+        <!-- Dirección donde se entregará el pedido -->
+        <direccion>
+            <calle>4a Calle 16-42</calle>
+            <zona>Zona 3</zona>
+            <ciudad>Escuintla</ciudad>
+            <!-- Código postal de Escuintla -->
+            <codigoPostal>05001</codigoPostal>
+        </direccion>
+    </cliente>
+
+    <!-- Persona encargada de recibir el pedido -->
+    <receptor>
+        <nombre>Alexander Diaz  </nombre>
+    </receptor>
+
+    <!-- Lista de productos solicitados -->
+    <productos>
+
+        <!-- 5 bolsas de cemento -->
+        <producto codigo="CEM-425" cantidad="5">
+            <nombre>Cemento</nombre>
+            <precio moneda="GTQ">82.50</precio>
+            <peso>42.5 kg</peso>
+        </producto>
+
+        <!-- 10 tubos de PVC de media pulgada -->
+        <producto codigo="PVC-050" cantidad="10">
+            <nombre>Tubo PVC</nombre>
+            <precio moneda="GTQ">18.90</precio>
+            <diametro>0.5 pulgadas</diametro>
+        </producto>
+
+        <!-- 1 taladro eléctrico -->
+        <producto codigo="TAL-E500" cantidad="1">
+            <nombre>Taladro</nombre>
+            <precio moneda="GTQ">650.00</precio>
+            <potencia>500 W</potencia>
+            <alimentacion>eléctrica</alimentacion>
+        </producto>
+
+    </productos>
+
+    <!-- Fecha en que se realizó el pedido -->
+    <fechaPedido>2026-03-12</fechaPedido>
+
+    <!-- La factura utilizará la misma dirección de entrega -->
+    <facturacion>
+        <mismaDireccion>true</mismaDireccion>
+    </facturacion>
+</pedido>
